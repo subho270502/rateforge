@@ -1,0 +1,42 @@
+# ── Build output ─────────────────────────────────────────
+target/
+*.jar
+*.war
+*.class
+
+# ── IDE ─────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# ── OS ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker volumes ──────────────────────────────────────
+redis_data/
+prometheus_data/
+grafana_data/
+
+# ── Environment secrets ─────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Spring Boot ─────────────────────────────────────────
+spring-shell.log
+
+# ── Future frontend ─────────────────────────────────────
+node_modules/
+
+# ── Misc ───────────────────────────────────────────────
+*.pid
+*.seed
